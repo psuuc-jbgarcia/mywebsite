@@ -6,7 +6,7 @@
     <title>Landing Page</title>
 </head>
 <body>
-    <h1>Welcome</h1> <br>
+    <h1>Welcome to our landing page</h1> <br>
     <button>
         <a href="login.php">Login</a>
     </button>
